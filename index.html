@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TechLumya AI — AI-native products for healthcare, agriculture & beyond</title>
+<meta name="description" content="TechLumya AI builds AI-native software products — Medigent (healthcare), KisanSeva (agritech), and an AI-assisted no-code app platform." />
+<!-- Meta domain verification — replace the content value with the string Meta gives you -->
+<!-- <meta name="facebook-domain-verification" content="PASTE_META_VALUE_HERE" /> -->
+<style>
+  :root {
+    --bg: #0a0e14;
+    --bg-soft: #121821;
+    --card: #161d28;
+    --border: #232c3a;
+    --text: #e8ecf1;
+    --muted: #94a1b2;
+    --accent: #5b8cff;
+    --accent-2: #7c5cff;
+    --green: #3ddc97;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(10,14,20,0.8); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
+  .logo span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .15s; }
+  .nav-links a:hover { color: var(--text); }
+  @media (max-width: 640px) { .nav-links { display: none; } }
+
+  .hero { padding: 120px 0 90px; text-align: center; }
+  .hero h1 {
+    font-size: clamp(34px, 6vw, 60px); font-weight: 800; letter-spacing: -0.03em;
+    line-height: 1.05; margin-bottom: 24px;
+  }
+  .hero h1 .grad { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p { font-size: clamp(16px, 2.4vw, 21px); color: var(--muted); max-width: 640px; margin: 0 auto 36px; }
+  .cta { display: inline-flex; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 13px 26px; border-radius: 10px; font-weight: 600;
+    font-size: 15px; text-decoration: none; transition: transform .1s, opacity .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #fff; }
+  .btn-ghost { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+
+  section { padding: 72px 0; }
+  .section-label { color: var(--accent); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; text-align: center; }
+  .section-title { font-size: clamp(26px, 4vw, 38px); font-weight: 800; letter-spacing: -0.02em; text-align: center; margin-bottom: 14px; }
+  .section-sub { color: var(--muted); text-align: center; max-width: 600px; margin: 0 auto 48px; }
+
+  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .product {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px;
+    transition: border-color .2s, transform .2s;
+  }
+  .product:hover { border-color: var(--accent); transform: translateY(-3px); }
+  .product .icon { width: 46px; height: 46px; border-radius: 11px; display: grid; place-items: center; font-size: 22px; margin-bottom: 18px; background: var(--bg-soft); border: 1px solid var(--border); }
+  .product h3 { font-size: 20px; margin-bottom: 8px; }
+  .product .status { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 14px; }
+  .status-live { background: rgba(61,220,151,0.12); color: var(--green); }
+  .status-soon { background: rgba(124,92,255,0.14); color: var(--accent-2); }
+  .product p { color: var(--muted); font-size: 15px; }
+
+  .about { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  @media (max-width: 720px) { .about-grid { grid-template-columns: 1fr; gap: 24px; } }
+  .about h2 { font-size: clamp(24px, 3.5vw, 34px); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 16px; }
+  .about p { color: var(--muted); margin-bottom: 16px; }
+  .stat-row { display: flex; gap: 32px; margin-top: 24px; }
+  .stat .n { font-size: 28px; font-weight: 800; }
+  .stat .l { font-size: 13px; color: var(--muted); }
+
+  .contact { text-align: center; }
+  .contact a.email { font-size: clamp(20px, 3vw, 28px); font-weight: 700; color: var(--text); text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 3px; }
+
+  footer { border-top: 1px solid var(--border); padding: 40px 0; }
+  .footer-grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; align-items: center; }
+  footer .legal { color: var(--muted); font-size: 13px; }
+  footer .legal strong { color: var(--text); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">Tech<span>Lumya</span> AI</div>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>We build <span class="grad">AI-native products</span><br/>that solve real problems.</h1>
+      <p>TechLumya AI designs and ships software where AI isn't a feature bolted on — it's the foundation. From healthcare to agriculture to developer tooling.</p>
+      <div class="cta">
+        <a href="#products" class="btn btn-primary">Our products</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-label">What we build</div>
+      <h2 class="section-title">Products</h2>
+      <p class="section-sub">A portfolio of AI-native applications, each targeting a sector where intelligent software creates outsized impact.</p>
+      <div class="products">
+        <div class="product">
+          <div class="icon">🩺</div>
+          <h3>Medigent</h3>
+          <div class="status status-live">Live</div>
+          <p>A multi-tenant healthcare platform — telemedicine, patient engagement over WhatsApp, and AI-assisted medical report parsing for clinics and doctors.</p>
+        </div>
+        <div class="product">
+          <div class="icon">🌾</div>
+          <h3>KisanSeva</h3>
+          <div class="status status-live">Live</div>
+          <p>An agritech platform for Indian farmers — AI crop-disease detection, bilingual (Hindi/English) guidance, and WhatsApp-first delivery.</p>
+        </div>
+        <div class="product">
+          <div class="icon">⚡</div>
+          <h3>AI App Platform</h3>
+          <div class="status status-soon">In development</div>
+          <p>Describe an app in plain English; get a scaffolded, deployable product. AI-assisted, no-code, with multi-model routing and managed infrastructure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <h2>Building from India, for the world.</h2>
+          <p>TechLumya AI is an early-stage product company founded by a team that ships. We don't do consulting decks — we build, deploy, and operate real software used by real people.</p>
+          <p>Our thesis: the next generation of category-defining products will be AI-native from day one. We're proving it one product at a time.</p>
+          <div class="stat-row">
+            <div class="stat"><div class="n">3</div><div class="l">products in portfolio</div></div>
+            <div class="stat"><div class="n">2</div><div class="l">sectors live</div></div>
+            <div class="stat"><div class="n">2026</div><div class="l">founded</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="product" style="cursor:default;">
+            <div class="icon">🧭</div>
+            <h3>How we work</h3>
+            <p style="margin-bottom:12px;">Small teams, AI-augmented, shipping continuously. Strict engineering discipline — staging-first deploys, automated testing, real observability.</p>
+            <p>Every product runs in production with paying-grade reliability from the start.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-label">Say hello</div>
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-sub">Partnerships, careers, or just curious about what we're building.</p>
+      <a class="email" href="mailto:hello@techlumya.com">hello@techlumya.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="logo">Tech<span>Lumya</span> AI</div>
+      <div class="legal">
+        © 2026 <strong>TECHLUMIYA AI PRIVATE LIMITED</strong>. All rights reserved.<br/>
+        Registered in India · hello@techlumya.com
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
